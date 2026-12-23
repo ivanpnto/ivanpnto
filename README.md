@@ -3,11 +3,7 @@
 Final-year **Computer Engineering** student at the **Universidad de Cantabria** (Spain), specializing in Computing, graduating in June 2027. I'm interested in **artificial intelligence, natural language processing and data analysis**, and I enjoy turning ideas into well-engineered, practical software.
 
 - 💼 Developer Intern – AWS Cloud Digital Transformation at **LKS**
-- 🖐️ Recently shipped **[Maniobra](https://github.com/ivanpnto/Maniobra)**, hand-gesture games and effects in the browser ([live demo](https://ivanpnto.github.io/Maniobra/))
-- 🤖 Shipped **[VaultMind](https://github.com/Jaime-RL/vaultmind-agents)**, a multi-agent research copilot with cost-aware LLM routing
-- 🎓 Completed the EUNICE micro-credential *Building Digital Products with Generative AI*
 - 🌍 International experience: Erasmus+ at the University of Catania (Italy) and an exchange at Poznań University of Technology (Poland)
-- ⏸️ **[CareerHub](https://github.com/ivanpnto/CareerHub)**, a full-stack app to organize the job search, is on hold while I finish my final-year project and internship
 
 ## Featured projects
 
