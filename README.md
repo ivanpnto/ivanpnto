@@ -3,7 +3,7 @@
 Final-year **Computer Engineering** student at the **Universidad de Cantabria** (Spain), specializing in Computing, graduating in June 2027. I'm interested in **artificial intelligence, natural language processing and data analysis**, and I enjoy turning ideas into well-engineered, practical software.
 
 - 💼 Developer Intern – AWS Cloud Digital Transformation at **LKS**
-- 🎓 Final-year project: a multi-agent assistant for Odoo Inventory (v19 and v20) that searches the documentation and a synthetic incident history and manages tickets, benchmarked against a single agent and a router to measure when multiple agents pay off
+- 🎓 Final-year project: a multi-agent assistant for Odoo Inventory, benchmarked against a single agent and a router to measure when multiple agents pay off
 - 🌍 International experience: Erasmus+ at the University of Catania (Italy) and an exchange at Poznań University of Technology (Poland)
 
 ## Featured projects
